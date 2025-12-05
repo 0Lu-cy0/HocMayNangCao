@@ -1,0 +1,11 @@
+{
+  "timestamp": "2025-11-02 15:10:00",
+  "test_accuracy": 0.9536693692207336,
+  "test_loss": 0.45387208461761475,
+  "epochs": 11,
+  "num_classes": 6,
+  "img_size": 100,
+  "batch_size": 128,
+  "gpu_used": true,
+  "platform": "Google Colab"
+}
